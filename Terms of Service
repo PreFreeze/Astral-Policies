@@ -1,0 +1,71 @@
+**Effective date:** December 8, 2026
+
+These terms apply to Astral Online (the "Bot"), the game bot run for the Astral Legion Discord server. By using any of the Bot's commands, buttons or menus, you agree to these terms. If you do not agree, do not use the Bot.
+
+## 1. Who runs the Bot
+
+The Bot is a community project run by the staff of the Astral Legion Discord server (the "Operators"). It is not made, endorsed or supported by Discord Inc.
+
+## 2. Eligibility
+
+You must meet the minimum age set by [Discord's Terms of Service](https://discord.com/terms) in your country, and you must follow Discord's Terms of Service and [Community Guidelines](https://discord.com/guidelines) while using the Bot.
+
+## 3. The game and virtual items
+
+- Coins, items, materials, gear, levels, badges, titles and every other in-game asset (together, "Virtual Items") have **no real-world value**. They cannot be bought, sold or exchanged for real money, goods or services.
+- Virtual Items are not your property. You get a limited permission to use them inside the Bot, and that permission can be withdrawn.
+- The Bot has no paid features. Nobody is authorised to sell Virtual Items, accounts or services connected to the Bot for real money.
+- Game balance changes over time. The Operators may change, rebalance, reset, add or remove any feature, reward or Virtual Item without notice or compensation.
+
+## 4. Fair play
+
+You agree not to:
+
+1. Use bugs, exploits or unintended behaviour for gain. If you find one, report it to staff instead of using it.
+2. Use alternate accounts to collect rewards, move coins or items, boost rankings, or get around a cooldown or limit.
+3. Use scripts, macros, self-bots or any other automation to run commands or press buttons.
+4. Trade, sell or give away Virtual Items or accounts for real money or anything outside the game.
+5. Scam other players, for example by misrepresenting a trade, auction listing or deal.
+6. Harass other players through the Bot, including with clan names, pet names, profile text or bounties.
+7. Try to disrupt, overload, reverse-engineer or gain unauthorised access to the Bot or the systems it runs on.
+
+## 5. Enforcement
+
+If you break these terms or the server's rules, the Operators may, at their discretion and without notice:
+
+- remove or reset Virtual Items, progress, badges or rankings, including items gained through an exploit or obtained by others from you;
+- remove you from leaderboards, clans, events or rewards;
+- block you from using the Bot, in whole or in part.
+
+Questions about enforcement go to server staff. Decisions by the Operators are final.
+
+## 6. Leaving the server
+
+If you leave the Astral Legion server, the Operators may remove you from leaderboards and move your coins to the server treasury. Staff can restore a removed player's progress if they return, but this is not guaranteed.
+
+## 7. Data the Bot uses
+
+To run the game, the Bot stores:
+
+- your Discord user ID and server ID;
+- your game progress and settings: coins, items, levels, XP, stats, quests, cooldowns, clan and social links, and your reminder and recap choices;
+- records of in-game transactions such as trades, auctions, market orders and coin transfers, used to keep the economy fair and investigate abuse;
+- the time of your last message and your time in voice channels, used to award XP.
+
+The Bot **does not read or store the content of your messages**. It does not request Discord's Message Content or Presence intents.
+
+The Bot only sends you direct messages when you turn on a feature that uses them, such as `/today reminders`, `/today recap` or `/profile alerts`, or when an in-game event involves you (for example, an achievement unlock, a sold auction listing or a mentorship milestone). You can turn these features off at any time.
+
+Data is stored on a server run by the Operators and backed up daily. It is not sold or shared with third parties. To ask for your data to be deleted, contact server staff. Deleting it removes all of your progress and cannot be undone.
+
+## 8. Availability and liability
+
+The Bot is provided **"as is" and "as available"**, without warranties of any kind. It may be offline, slow or lose data, including because of bugs, restarts, outages or restores from backup. The Operators are not responsible for any loss of Virtual Items or progress, or for any other loss arising from use of the Bot, to the extent permitted by law.
+
+## 9. Changes to these terms
+
+The Operators may update these terms. The effective date at the top shows when they last changed, and significant changes will be announced in the server. Using the Bot after a change means you accept the updated terms.
+
+## 10. Contact
+
+For questions about these terms, contact the Astral Legion staff through the server's support or modmail channels.
