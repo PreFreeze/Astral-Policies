@@ -1,0 +1,87 @@
+**Effective date:** December 8, 2026
+
+This policy explains what data Astral Online (the "Bot") collects, why, how long it is kept and how to have it deleted. The Bot is run by the staff of the Astral Legion Discord server (the "Operators"). It should be read alongside the [Terms of Service](TERMS.md).
+
+## Summary
+
+- The Bot stores your Discord user ID and your game progress. It does not store your username, avatar or email.
+- It **never reads or stores the content of your messages**.
+- Your data is used only to run the game. It is not sold, shared or used for advertising.
+- You can ask server staff to delete your data at any time.
+
+## 1. Data the Bot collects
+
+| Data | Examples | Why |
+| --- | --- | --- |
+| Discord IDs | Your user ID and the server's ID | To link your progress to you |
+| Game progress | Coins, items, gear, levels, XP, stats, traits, quests, cooldowns, pets, businesses, badges, titles, achievements | To run the game |
+| Social and clan links | Your clan and rank, oathbond partner, mentor or mentee | To run clans and social features |
+| Text you enter | Pet names, clan names, tags and descriptions, gear loadout names | To show them in the game |
+| Activity timing | The time of your last message, and time spent in voice channels | To award chat and voice XP |
+| Transactions | Trades, auction listings, market orders, bounties, and coins received each day | To keep the economy fair and investigate abuse |
+| Command usage | Which commands were used each day, and by which user IDs | To see which features players use |
+| Preferences | Reminder, weekly recap and lobby alert settings | To send you only the DMs you asked for |
+| Error logs | Technical errors, which can include a user ID or command name | To find and fix bugs |
+
+### What the Bot does not collect
+
+- **Message content.** The Bot counts that you sent a message, not what it says. It does not request Discord's Message Content intent.
+- **Presence.** The Bot does not track your online status or what you are playing. It does not request the Presence intent.
+- **Usernames, avatars, email addresses, IP addresses or payment details.** Display names are read from Discord when they are shown and are not saved.
+
+The Bot can see the server's member list (Discord's Server Members intent). It uses this only to give out level roles and to tell which players have left the server.
+
+## 2. How the data is used
+
+Your data is used only to:
+
+- run the game and its features, such as leaderboards, clans, trading and events;
+- send direct messages you turned on, and DMs about in-game events that involve you;
+- keep the game fair: detecting exploits, alternate accounts and unusual coin movements;
+- understand which features are used, so the game can be improved;
+- fix bugs.
+
+## 3. Who can see it
+
+- **Other players** can see what the game shows publicly, such as your profile card, levels, badges, leaderboard positions, clan membership and auction listings.
+- **The Operators** can see all stored data, and use it to run and moderate the game.
+- **Discord** processes all messages and interactions on its platform under its own [Privacy Policy](https://discord.com/privacy).
+
+The Operators do not sell, rent or share your data with anyone else, and do not use it for advertising.
+
+## 4. Storage and retention
+
+Data is stored on a server run by the Operators.
+
+| Data | Kept for |
+| --- | --- |
+| Game progress, preferences and social links | As long as you play, or until it is deleted |
+| Daily coin records | 30 days |
+| Command usage records | 60 days |
+| Daily backups | 7 days |
+| Error logs | Rotated by size; only the latest few files are kept |
+| Archive of players who left | Until staff remove it (kept so returning players can be restored) |
+
+When you leave the Astral Legion server, staff may remove you from leaderboards and move your progress into the archive.
+
+## 5. Your choices
+
+- **Turn off DMs:** use `/today reminders:Off`, `/today recap:Off` and `/profile alerts`. You can also block DMs from the server in Discord's privacy settings.
+- **See your data:** most of it is visible through commands such as `/profile view`, `/economy stats`, `/economy inventory` and `/today`. You can ask staff for a full copy.
+- **Delete your data:** ask server staff. Your progress, items and records will be removed, including from the leavers' archive. Backups are overwritten within 7 days. Deletion cannot be undone.
+
+## 6. Children
+
+The Bot is intended only for users who meet the minimum age in [Discord's Terms of Service](https://discord.com/terms) for their country. If you believe a child under that age has used the Bot, contact staff and their data will be deleted.
+
+## 7. Security
+
+Data is stored on a private server that only the Operators can access, and the Bot's credentials are kept separate from its data. No system is perfectly secure, and the Operators cannot guarantee that data will never be lost or accessed without permission.
+
+## 8. Changes to this policy
+
+The Operators may update this policy. The effective date at the top shows when it last changed, and significant changes will be announced in the server.
+
+## 9. Contact
+
+For privacy questions or requests, contact the Astral Legion staff through the server's support or modmail channels.
